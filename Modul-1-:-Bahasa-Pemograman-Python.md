@@ -96,7 +96,7 @@ Case adalah cara penulisan huruf besar dan huruf kecil dalam identifier seperti 
 Penulisan sintaks dalam Python bersifat case sensitive, artinya huruf besar dan huruf kecil dianggap berbeda. contoh:
 ```bash
 judul = "Belajar Dasar-dasar Python"
-Judul = “Tutor Membuat Program Python”
+Judul = "Tutor Membuat Program Python"
 print(f'{judul}')
 print(f'{Judul}')
 ```
@@ -275,7 +275,7 @@ print "Tinggi : ", tinggi
 ```
 
 
-Konversi Tipe Data
+### Konversi Tipe Data
 Meskipun Python telah otomatis mendeteksi tipe data yang tersimpan dalam variabel, tapi ada kalanya kita perlu melakukan konversi tipe data.
 
 Misalkan, pada contoh berikut ini:
@@ -311,7 +311,7 @@ bin() untuk mengubah menjadi bilangan Biner.
 hex() untuk mengubah menjadi bilangan Heksadesimal.
 oct() untuk mengubah menjadi bilangan okta.
 
-Input dan Output
+# Input dan Output
 
 Input berasal dari kata in dan put dimana kita meletakkan sesuatu ke dalam atau bisa kita sebut dengan memasukkan. Input bertugas untuk memasukkan suatu data dimana data itu akan di proses oleh program.
 
@@ -540,7 +540,7 @@ Apa hasil dari NOT False?
  True
 ```
 
-Operator Bitwise
+### Operator Bitwise
 Operator ini digunakan untuk melakukan operasi berdasarkan bilangan biner.
 
 Operator		Simbol
@@ -585,5 +585,5 @@ Hasil dari operasi Left Shift adalah 315251973915934720
 Hasil dari operasi Right Shift adalah 0
 ```
 
-Operator Ternary
+### Operator Ternary
 Operator ini biasa digunakan seperti percabangan cara penggunaannya di bahasa pemrograman lain adalah dengan menggunakan tanda tanya ? dan titik dua :. Sedangkan python tidak memiliki operator tenary oleh karena itu kita bisa menggunakan IF/ELSE
