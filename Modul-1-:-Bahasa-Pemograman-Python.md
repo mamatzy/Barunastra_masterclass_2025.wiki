@@ -1,29 +1,30 @@
 ## Daftar Isi
 - Pengenalan Bahasa Python
-> * Apa itu python?
-> * Apa yang dapat dilakukan python?
-> * Apa yang membedakan python dengan bahasa pemograman lain?
+> Apa itu python?
+> Apa yang dapat dilakukan python?
+> Apa yang membedakan python dengan bahasa pemograman lain?
 - Aturan Penulisan Python
-> * Penulisan Statement
-> * Penulisan String
-> * Penulisan Case
-> * Penulisan Blok Program
-> * Penulisan Komentar
+> Penulisan Statement
+> Penulisan String
+> Penulisan Case
+> Penulisan Blok Program
+> Penulisan Komentar
 - Variabel dan Tipe Data
-> * Format Penulisan Variabel
-> * Aturan Penulisan Variabel
-> * Menghapus Variabel
-> * Tipe data
-> * Jenis-Jenis Tipe Data
-> * Konversi Tipe Data
+> Format Penulisan Variabel
+> Aturan Penulisan Variabel
+> Menghapus Variabel
+> Tipe data
+> Jenis-Jenis Tipe Data
+> Konversi Tipe Data
 - Input dan Output
-> * Penulisan Input
-> * Penulisan Output
+> Penulisan Input
+> Penulisan Output
 - Operator
-> * Operator Aritmatika
-> * Operator Penugasan
-> * Operator Logika
-> * Operator Bitwise
+> Operator Aritmatika
+> Operator Penugasan
+> Operator Logika
+> Operator Bitwise
+
 
 
 ## Pengenalan Bahasa Pemograman Python
@@ -41,6 +42,7 @@ Python adalah bahasa pemrograman yang populer. Bahasa ini dibuat oleh Guido van 
 * Menggunakan indentasi untuk mendefinisikan blok kode, membuatnya lebih mudah dibaca dibandingkan bahasa lain yang menggunakan kurung kurawal. 
 * Dieksekusi baris demi baris(interpreter), memungkinkan pengembang untuk dengan cepat mengidentifikasi dan memperbaiki kesalahan. 
 * Python memiliki komunitas yang besar dan aktif, serta berbagai pustaka dan kerangka kerja yang mendukung berbagai jenis proyek. 
+
 
 
 ## Aturan Dasar Python 
@@ -71,46 +73,33 @@ String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasany
 
 contoh:
 ```bash
-print("Halo"); print("teman-teman")
-print("Halo", end=" "); print("teman-teman")
-umur = 18; kelas=12; print(f"saya berumur {umur} tahun berada di kelas {kelas}")
-```
 judul = "Belajar Pemrograman Python"
 bulan = 'Februari'
+```
 
 atau kita juga bisa menggunakan triple tanda petik contoh:
 ```bash
-print("Halo"); print("teman-teman")
-print("Halo", end=" "); print("teman-teman")
-umur = 18; kelas=12; print(f"saya berumur {umur} tahun berada di kelas {kelas}")
-```
 judul = """Belajar Pemrograman Python"""
 bulan = '''Februari'''
+```
 
 ### Penulisan Case
 Case adalah cara penulisan huruf besar dan huruf kecil dalam identifier seperti variabel, fungsi, atau nama file.
 
 Penulisan sintaks dalam Python bersifat case sensitive, artinya huruf besar dan huruf kecil dianggap berbeda. contoh:
 ```bash
-print("Halo"); print("teman-teman")
-print("Halo", end=" "); print("teman-teman")
-umur = 18; kelas=12; print(f"saya berumur {umur} tahun berada di kelas {kelas}")
-```
 judul = "Belajar Dasar-dasar Python"
 Judul = “Tutor Membuat Program Python”
 print(f'{judul}')
 print(f'{Judul}')
+```
 dalam contoh diatas judul dianggap berbeda dengan Judul
 
-Penulisan Blok Program
+### Penulisan Blok Program
 Blok program adalah kumpulan dari beberapa statement yang digabungkan dalam satu blok. Penulisan blok program harus ditambahkan indentasi (spasi 2x/4x atau tab).
 
 contoh yang salah:
 ```bash
-print("Halo"); print("teman-teman")
-print("Halo", end=" "); print("teman-teman")
-umur = 18; kelas=12; print(f"saya berumur {umur} tahun berada di kelas {kelas}")
-```
 ## blok percabangan if
 password = "admin123"
 if password == "admin123":
@@ -118,9 +107,10 @@ print("Selamat Datang Admin")
 ## blok percabangan for
 for i in range(10):
 print(i)
-
+```
 
 contoh yang benar:
+```bash
 ## blok percabangan if
 password = "admin123"
 if password == "admin123":
@@ -128,6 +118,7 @@ if password == "admin123":
 ## blok percabangan for
 for i in range(10):
     print(i)
+```
 
 ada beberapa macam blok dalam python, yaitu
 Blok Percabangan
@@ -137,19 +128,23 @@ Blok Class
 Blok Exception
 Blok With
 
-Cara Penulisan Komentar
+### Cara Penulisan Komentar
 Komentar merupakan baris kode yang tidak akan dieksekusi. Komentar digunakan untuk memberikan informasi tambahan dan untuk menonaktifkan kode. Ada beberapa cara menulis komentar pada pemrograman Python.
 
 Menggunakan Tanda Pagar (#) contoh:
+```bash
 # ini adalah komentar
 # menggunakan tanda pagar
+```
 
 Menggunakan tanda petik Selain untuk mengapit teks (string), tanda petik juga dapat digunakan untuk membuat komentar. contoh:
+```bash
 " ini komentar menggunakan tanda petik ganda"
 ' yang ini menggunakan petik tunggal'
+```
 
 Penulisan komentar menggunakan tanda petik kurang direkomendasikan, biasanya orang lebih memilih meggunakan tanda petik tiga kali. Menggunakan Triple Tanda Petik Sedangkan triple tanda petik biasanya digunakan untuk menuliskan dokumentasi. contoh:
-
+```bash
 ### masih belum ngerti iki piye
 class Pagar:
     """kelas pagar digunakan untuk membuat objek pagar. Dibuat hanya sebagai contoh"""
@@ -162,6 +157,7 @@ class Pagar:
 print Pagar.__doc__
 input('\ntekan [enter] untuk melihat bantuan (dokumentasi) kelas: ')
 help(Pagar) # untuk melihat dokumentasi kelas
+```
 
 Namun tanda petik juga kurang direkomendasikan untuk selain dokumentasi karena baris yang dicomment dianggap sebagai data string. Hal ini berpengaruh ke penggunaan memori dan kadang membuat error ketika menggunakan workspace tertentu.
 
