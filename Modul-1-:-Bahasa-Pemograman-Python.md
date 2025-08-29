@@ -1,29 +1,34 @@
 ## Daftar Isi
+
 - Pengenalan Bahasa Python
-> Apa itu python?
-> Apa yang dapat dilakukan python?
-> Apa yang membedakan python dengan bahasa pemograman lain?
+* > Apa itu python?
+* > Apa yang dapat dilakukan python?
+* > Apa yang membedakan python dengan bahasa pemograman lain?
+
 - Aturan Penulisan Python
-> Penulisan Statement
-> Penulisan String
-> Penulisan Case
-> Penulisan Blok Program
-> Penulisan Komentar
+* > Penulisan Statement
+* > Penulisan String
+* > Penulisan Case
+* > Penulisan Blok Program
+* > Penulisan Komentar
+
 - Variabel dan Tipe Data
-> Format Penulisan Variabel
-> Aturan Penulisan Variabel
-> Menghapus Variabel
-> Tipe data
-> Jenis-Jenis Tipe Data
-> Konversi Tipe Data
+* > Format Penulisan Variabel
+* > Aturan Penulisan Variabel
+* > Menghapus Variabel
+* > Tipe data
+* > Jenis-Jenis Tipe Data
+* > Konversi Tipe Data
+
 - Input dan Output
-> Penulisan Input
-> Penulisan Output
+* > Penulisan Input
+* > Penulisan Output
+
 - Operator
-> Operator Aritmatika
-> Operator Penugasan
-> Operator Logika
-> Operator Bitwise
+* > Operator Aritmatika
+* > Operator Penugasan
+* > Operator Logika
+* > Operator Bitwise
 
 
 
@@ -54,16 +59,14 @@ Statement adalah sebuah instruksi atau kalimat perintah yang akan dieksekusi ole
 contoh:
 ```bash
 print("Hello para Master Students")
-print(“Selamat datang di Master Class”)
+print("Selamat datang di Master Class")
 ```
 
 Penulisan satu statement tidak diakhiri dengan tanda titik-koma. Tetapi jika kita ingin menulis banyak statement kita harus mengakhirinya dengan tanda titik-koma.
 
 contoh:
 ```bash
-print("Halo"); print("teman-teman")
-print("Halo", end=" "); print("teman-teman")
-umur = 18; kelas=12; print(f"saya berumur {umur} tahun berada di kelas {kelas}")
+print("Hello para Master Students"); print("Selamat datang di Master Class")
 ```
 
 Walaupun tidak dianjurkan untuk menulis lebih dari satu statement dalam satu baris. Karena akan sulit dibaca.
@@ -75,12 +78,16 @@ contoh:
 ```bash
 judul = "Belajar Pemrograman Python"
 bulan = 'Februari'
+print(judul)
+print(bulan)
 ```
 
 atau kita juga bisa menggunakan triple tanda petik contoh:
 ```bash
 judul = """Belajar Pemrograman Python"""
 bulan = '''Februari'''
+print(judul)
+print(bulan)
 ```
 
 ### Penulisan Case
@@ -154,7 +161,8 @@ class Pagar:
         self.bahan = bahan
 
 ## Mengakses dokumentasi kelas
-print Pagar.__doc__
+print 
+Pagar.__doc__
 input('\ntekan [enter] untuk melihat bantuan (dokumentasi) kelas: ')
 help(Pagar) # untuk melihat dokumentasi kelas
 ```
