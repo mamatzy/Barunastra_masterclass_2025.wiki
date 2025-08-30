@@ -30,9 +30,10 @@ Sebaliknya jika kondisi tersebut bernilai FALSE (0), kode yang di dalam bracket 
 Penulisan blok if, harus diberikan indentasi tab atau spasi 2x.
 
 syntax:
-
+```bash
 if condition:
     # body of if statement
+```
 
 ❌ Contoh penulisan yang salah:
 ```bash
@@ -42,53 +43,61 @@ print("Kamu harus ikut remidi")
 
 ✔️ Contoh penulisan yang benar:
 ```bash
-
-```
 if lulus == "tidak":
     print("kamu harus ikut remidi")
+```
+
+
 Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
-
 
 ### Flowchart
 
 Code
 ```bash
-
-```
-lulus = raw_input("Apakah kamu lulus? [ya/tidak]: ")
+lulus = input("Apakah kamu lulus? [ya/tidak]: ")
 if lulus == "tidak":
    print("yahh.. kamu harus ikut remed")
+elif lulus == "ya":
+   print("yey selamat")
+else :
+   print("ngetik yang bener cu")
+```
 
 Input #1
 ```bash
-
-```
 tidak
+```
 
 Output #1
 ```bash
-
-```
 Apakah kamu lulus? [ya/tidak]: yahh.. kamu harus ikut remed
+```
 
 Input #2
 ```bash
-
-```
 ya
+```
 
 Output #2
 ```bash
-
+Apakah kamu lulus? [ya/tidak]: yey selamat
 ```
-Apakah kamu lulus? [ya/tidak]: 
+
+Input #3
+```bash
+awikwok
+```
+
+Output #2
+```bash
+Apakah kamu lulus? [ya/tidak]: ngetik yang bener cu
+```
+
 
 
 Study Case #2
 ```bash
-
-```
 total_belanja = input("Total belanja: Rp ")
 # jumlah yang harus dibayar adalah berapa total belanjaannya
 # tapi kalau dapat diskon akan berkurang
@@ -104,49 +113,49 @@ if total_belanja > 100000:
 print("Total yang harus dibayar: Rp %s" % bayar)
 print("Terima kasih sudah berbelanja")
 print("Datang lagi yaa...")
+```
 
 Output
 ```bash
-
-```
 ???
+```
 
 ### Percabangan If-Else
 Percabangan if-else digunakan saat terdapat dua pilihan keputusan.
 
 Syntax
 ```bash
-
-```
 if condition:
     # body of if statement
 else:
     # body of else statement
+```
+
 
 Di sini, jika pernyataan condition dalam if bernilai:
 True - body if dieksekusi, dan body else dilewati.
 False - body else dieksekusi, dan body if dilewati
 
+
 Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
 Flowchart
 
-
 Code
 ```bash
-
-```
 lulus = raw_input("Apakah kamu lulus? [ya/tidak]: ")
 if lulus == "tidak":
    print("yahh.. kamu harus ikut remed")
 else:
    print("yipiyey kamu naik kelas :D")
+```
+
 
 Input #1
 ```bash
-
-```
 tidak
+```
+
 
 Output #1
 ```bash
@@ -258,6 +267,9 @@ Perulangan for disebut counted loop (perulangan yang terhitung), sementara perul
 
 ### Perulangan For
 Syntax
+```bash
+
+```
 
 for index in range(banyak_perulangan):
     # jalankan kode ini
@@ -270,6 +282,9 @@ for i in range(ulang):
     print(f"Perulangan ke-{i}")
 
 Output
+```bash
+
+```
 
 Perulangan ke-0
 Perulangan ke-1
@@ -283,6 +298,9 @@ Perulangan ke-8
 Perulangan ke-9
 
 Study Case #2
+```bash
+
+```
 With break statement
 
 fruits = ["apple", "banana", "cherry"]
@@ -290,8 +308,12 @@ for x in fruits:
   print(x) 
   if x == "banana":
     break
-Output
 
+
+Output
+```bash
+
+```
 apple
 banana
 Study Case #3
@@ -304,7 +326,9 @@ for x in fruits:
   print(x)
 
 Output
+```bash
 
+```
 apple
 cherry
 
@@ -312,7 +336,9 @@ cherry
 Dengan perulangan while kita dapat mengeksekusi sekumpulan pernyataan selama kondisinya True (benar).
 
 Syntax
+```bash
 
+```
 while <condition>:
     # jalankan kode ini
 # kode ini berada di luar perulangan while
@@ -322,7 +348,9 @@ while i < 6:
   print(i)
   i += 1
 Output
+```bash
 
+```
 1
 2
 3
@@ -330,6 +358,9 @@ Output
 5
 
 Study Case #2
+```bash
+
+```
 With break statement With the break statement we can stop the loop even if the while condition is true:
 
 i = 1
@@ -340,20 +371,27 @@ while i < 6:
   i += 1
 
 Output
+```bash
 
+```
 1
 2
 3
 
 Study Case #3
 With continue statement With the continue statement we can stop the current iteration, and continue with the next
+```bash
 
+```
 i = 0
 while i < 6:
   i += 1
   if i == 3:
     continue
   print(i)
+```bash
+
+```
 Output
 
 1
