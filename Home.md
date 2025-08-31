@@ -1,18 +1,15 @@
 # Barunastra Masterclass 2025 
 
-## Modul 1 : Bahasa Pemograman Python
+## [Modul 1 : Bahasa Pemograman Python](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python)
 - Pengenalan Bahasa Python
 - Aturan Dasar Python
 - Variabel dan Tipe Data
 - Input dan Output
 - Operator
 
-## [Modul 2 : Pengkondisian dan Perulangan](url)
-- Pengkondisian if else
-- Pengkondisian if elif else
-- Pengkondisian bersarang
-- Perulangan for 
-- Perulangan while
+## [Modul 2 : Pengkondisian dan Perulangan](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan)
+- Percabangan
+- Perulangan
 
 ## Modul 3 : Library Opencv
 - Library di python
