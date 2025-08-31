@@ -115,10 +115,7 @@ print("Terima kasih sudah berbelanja")
 print("Datang lagi yaa...")
 ```
 
-Output
-```bash
-???
-```
+
 
 ### Percabangan If-Else
 Percabangan if-else digunakan saat terdapat dua pilihan keputusan.
@@ -143,7 +140,7 @@ Flowchart
 
 Code
 ```bash
-lulus = raw_input("Apakah kamu lulus? [ya/tidak]: ")
+lulus = input("Apakah kamu lulus? [ya/tidak]: ")
 if lulus == "tidak":
    print("yahh.. kamu harus ikut remed")
 else:
@@ -159,34 +156,30 @@ tidak
 
 Output #1
 ```bash
-
-```
 Apakah kamu lulus? [ya/tidak]: yahh.. kamu harus ikut remed
+```
 
 Input #2
 ```bash
-
-```
 ya
+```
 
 Output #2
 ```bash
-
-```
 Apakah kamu lulus? [ya/tidak]: yipiyey kamu naik kelas :D
+```
 
 ### Percabangan If-Elif-Else
 Percabangan if-elif-else digunakan saat terdapat lebih dari dua pilihan keputusan.
 Syntax
 ```bash
-
-```
 if condition1:
     # code block 1
 elif condition2:
     # code block 2
 else: 
     # code block 3
+```
 
 Di Sini,
 if condition1 - Jika condition1 bernilai true, maka program akan mengeksekusi blok kode 1.
@@ -195,8 +188,6 @@ else - Jika condition1 dan condition2 bernilai false, program secara default aka
 
 Study Case #1
 ```bash
-
-```
 nilai = input("Inputkan nilaimu: ")
 if nilai >= 90:
    grade = "A"
@@ -214,27 +205,23 @@ else:
    grade = "E"
 
 print("Grade: %s" % grade)
+```
 
 Input #1
 ```bash
-
-```
 95
+```
 
 Output #1
 ```bash
-
-```
 A
-
+```
 
 ### Percabangan Bersarang
 flowchart
 
 Syntax
 ```bash
-
-```
 if (condition1):
    # Executes when condition1 is true
    if (condition2): 
@@ -252,13 +239,13 @@ if x > 10:
     print("but not above 20.")
 else:
    print("Under TEN!")
+```
 
 Output
 ```bash
-
-```
 Above ten,
 and also above 20!
+```
 
 # Perulangan
 Perulangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuatu secara berulang-ulang. Terdapat dua jenis perualangan dalam bahasa pemrograman python, yaitu perulangan dengan for dan while.
@@ -266,26 +253,21 @@ Perulangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuat
 Perulangan for disebut counted loop (perulangan yang terhitung), sementara perulangan while disebut uncounted loop (perulangan yang tak terhitung). Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara while untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
 
 ### Perulangan For
+
 Syntax
-```bash
-
-```
-
 for index in range(banyak_perulangan):
     # jalankan kode ini
     # jalankan juga kode ini
 #kode ini tidak akan diulang karena berada di luar for
 Study Case #1
 ulang = 10
-
+```bash
 for i in range(ulang):
     print(f"Perulangan ke-{i}")
+```
 
 Output
 ```bash
-
-```
-
 Perulangan ke-0
 Perulangan ke-1
 Perulangan ke-2
@@ -296,49 +278,48 @@ Perulangan ke-6
 Perulangan ke-7
 Perulangan ke-8
 Perulangan ke-9
+```
+
 
 Study Case #2
-```bash
-
-```
 With break statement
-
+```bash
 fruits = ["apple", "banana", "cherry"]
 for x in fruits:
   print(x) 
   if x == "banana":
     break
+```
 
 
 Output
 ```bash
-
-```
 apple
 banana
+```
+
 Study Case #3
 With continue statement
 
+```bash
 fruits = ["apple", "banana", "cherry"]
 for x in fruits:
   if x == "banana":
     continue
   print(x)
+```
 
 Output
 ```bash
-
-```
 apple
 cherry
+```
 
 ### Perulangan While
 Dengan perulangan while kita dapat mengeksekusi sekumpulan pernyataan selama kondisinya True (benar).
 
 Syntax
 ```bash
-
-```
 while <condition>:
     # jalankan kode ini
 # kode ini berada di luar perulangan while
@@ -347,55 +328,52 @@ i = 1
 while i < 6:
   print(i)
   i += 1
+```
+
 Output
 ```bash
-
-```
 1
 2
 3
 4
 5
+```
 
 Study Case #2
-```bash
 
-```
 With break statement With the break statement we can stop the loop even if the while condition is true:
-
+```bash
 i = 1
 while i < 6:
   print(i)
   if i == 3:
     break
   i += 1
+```
 
 Output
 ```bash
-
-```
 1
 2
 3
+```
 
 Study Case #3
 With continue statement With the continue statement we can stop the current iteration, and continue with the next
 ```bash
-
-```
 i = 0
 while i < 6:
   i += 1
   if i == 3:
     continue
   print(i)
-```bash
-
 ```
-Output
 
+Output
+```bash
 1
 2
 4
 5
 6
+```
