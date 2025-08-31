@@ -48,20 +48,14 @@ if lulus == "tidak":
 ```
 
 
-Study Case #1
+## Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
-
-### Flowchart
 
 Code
 ```bash
 lulus = input("Apakah kamu lulus? [ya/tidak]: ")
 if lulus == "tidak":
    print("yahh.. kamu harus ikut remed")
-elif lulus == "ya":
-   print("yey selamat")
-else :
-   print("ngetik yang bener cu")
 ```
 
 Input #1
@@ -74,6 +68,8 @@ Output #1
 Apakah kamu lulus? [ya/tidak]: yahh.. kamu harus ikut remed
 ```
 
+namun jika kalian memasukkan selain kata "tidak" maka tidak akan ada yang tampil
+
 Input #2
 ```bash
 ya
@@ -81,22 +77,13 @@ ya
 
 Output #2
 ```bash
-Apakah kamu lulus? [ya/tidak]: yey selamat
-```
-
-Input #3
-```bash
-awikwok
-```
-
-Output #2
-```bash
-Apakah kamu lulus? [ya/tidak]: ngetik yang bener cu
+Apakah kamu lulus? [ya/tidak]: 
 ```
 
 
 
-Study Case #2
+## Study Case #2
+
 ```bash
 total_belanja = input("Total belanja: Rp ")
 # jumlah yang harus dibayar adalah berapa total belanjaannya
@@ -134,9 +121,12 @@ True - body if dieksekusi, dan body else dilewati.
 False - body else dieksekusi, dan body if dilewati
 
 
-Study Case #1
+## Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
 Flowchart
+
+### Flowchart
+![image](https://github.com/user-attachments/assets/1a567e98-a5cc-4ce9-ada8-bf05d5e4c7da)
 
 Code
 ```bash
@@ -186,39 +176,50 @@ if condition1 - Jika condition1 bernilai true, maka program akan mengeksekusi bl
 elif condition2 - Jika condition1 bernilai false, maka program akan memeriksa condition2. Jika condition2 bernilai true, maka program akan mengeksekusi blok kode 2.
 else - Jika condition1 dan condition2 bernilai false, program secara default akan mengeksekusi blok kode 3.
 
-Study Case #1
+## Study Case #1
 ```bash
-nilai = input("Inputkan nilaimu: ")
-if nilai >= 90:
-   grade = "A"
-elif nilai >= 80:
-   grade = "B+"
-elif nilai >= 70:
-   grade = "B"
-elif nilai >= 60:
-   grade = "C+"
-elif nilai >= 50:
-   grade = "C"
-elif nilai >= 40:
-   grade = "D"
-else:
-   grade = "E"
-
-print("Grade: %s" % grade)
+lulus = input("Apakah kamu lulus? [ya/tidak]: ")
+if lulus == "tidak":
+   print("yahh.. kamu harus ikut remed")
+elif lulus == "ya":
+   print("yey selamat")
+else :
+   print("ngetik yang bener cu")
 ```
 
 Input #1
 ```bash
-95
+tidak
 ```
 
 Output #1
 ```bash
-A
+Apakah kamu lulus? [ya/tidak]: yahh.. kamu harus ikut remed
+```
+
+Input #2
+```bash
+ya
+```
+
+Output #2
+```bash
+Apakah kamu lulus? [ya/tidak]: yey selamat
+```
+
+Input #3
+```bash
+awikwok
+```
+
+Output #3
+```bash
+Apakah kamu lulus? [ya/tidak]: ngetik yang bener cu
 ```
 
 ### Percabangan Bersarang
 flowchart
+![image](https://github.com/user-attachments/assets/24d42f78-feb1-44fb-a71b-ea3176408091)
 
 Syntax
 ```bash
@@ -228,7 +229,8 @@ if (condition1):
       # Executes when condition2 is true
    # if Block is end here
 # if Block is end here
-Study Case #1
+
+## Study Case #1
 x = 41
 
 if x > 10:
@@ -255,11 +257,14 @@ Perulangan for disebut counted loop (perulangan yang terhitung), sementara perul
 ### Perulangan For
 
 Syntax
+```bash
 for index in range(banyak_perulangan):
     # jalankan kode ini
     # jalankan juga kode ini
 #kode ini tidak akan diulang karena berada di luar for
-Study Case #1
+```
+
+## Study Case #1
 ulang = 10
 ```bash
 for i in range(ulang):
@@ -281,7 +286,7 @@ Perulangan ke-9
 ```
 
 
-Study Case #2
+## Study Case #2
 With break statement
 ```bash
 fruits = ["apple", "banana", "cherry"]
@@ -298,7 +303,7 @@ apple
 banana
 ```
 
-Study Case #3
+## Study Case #3
 With continue statement
 
 ```bash
@@ -323,12 +328,17 @@ Syntax
 while <condition>:
     # jalankan kode ini
 # kode ini berada di luar perulangan while
-Study Case #1
+```
+
+
+## Study Case #1
+```bash
 i = 1
 while i < 6:
   print(i)
   i += 1
 ```
+
 
 Output
 ```bash
@@ -339,7 +349,7 @@ Output
 5
 ```
 
-Study Case #2
+## Study Case #2
 
 With break statement With the break statement we can stop the loop even if the while condition is true:
 ```bash
@@ -358,7 +368,7 @@ Output
 3
 ```
 
-Study Case #3
+## Study Case #3
 With continue statement With the continue statement we can stop the current iteration, and continue with the next
 ```bash
 i = 0
