@@ -71,6 +71,12 @@ print("Hello para Master Students"); print("Selamat datang di Master Class")
 
 Walaupun tidak dianjurkan untuk menulis lebih dari satu statement dalam satu baris. Karena akan sulit dibaca.
 
+Bisa dilihat bahwa meskipun ditulis dalam satu line, kalimatnya masih diprint ke bawah. Ini terjadi karena di python, metode print terotomatis menambahkan breakline di akhir kata. Jika kalian tidak ingin ada enter atau breakline, kalian bisa menambahkan seperti ini
+
+```bash
+print("Hello para Master Students", end=" "); print("Selamat datang di Master Class")
+```
+
 ### Penulisan String
 String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasanya ditulis dengan dibungkus menggunakan tanda petik. Bisa menggunakan tanda petik tunggal maupun ganda.
 
@@ -185,8 +191,8 @@ contoh:
 ```bash
 hari = "selasa"
 tanggal = 19
-Kita bisa melihat isi dari suatu variabel dengan menggunakan fungsi print().
 ```
+Kita bisa melihat isi dari suatu variabel dengan menggunakan fungsi print().
 
 contoh : 
 ```bash
@@ -218,10 +224,10 @@ Cara mengisi nilai variabel ditentukan dengan jenis datanya, misalkan untuk tipe
 
 contoh:
 ```bash
-nama = "Oguri Cap"
-tahun = 2024
-jarak = 108.23
-mahasiswa = True
+nama = "Oguri Cap" # ini string
+umur = 25.3        # ini float
+kemenangan = 32    # ini int
+goat = True        # ini boolean
 ```
 
 Nanti Python akan seara otomatis mengenali tipe data apa yang tersimpan dalam sebuah variabel.
@@ -256,22 +262,26 @@ Penulisan True dan False, huruf pertamnya harus kapital dan tanpa tanda petik.
 
 contoh:
 ```bash
-belajar = True
-malas = 0 # sebenarnya tipenya int, tapi bisa juga dianggap bool yaitu flase
+belajar = False
+if belajar == 1 :
+    print("otw cumlaude bosku")
+else :
+    print("awas ngulang")
 ```
 
 berikut adalah contoh sederhana membuat program dengan menggunakan variabel dan tipe data.
 ```bash
-nama = "Hartono"
-alamat = 'Mataram'
-umur = 19
-tinggi = 170.5
+nama = "Kira Yoshikage"
+alamat = 'Morioh'
+umur = 33
+tinggi = 175.5
 menikah = False
 # mencetak isi variabel
-print "Nama : ", nama
-print "Alamat : ", alamat
-print "Umur : ", umur
-print "Tinggi : ", tinggi
+print ("Nama : ", nama)
+print ("Alamat : ", alamat)
+print ("Umur : ", umur) 
+print ("Tinggi : ", tinggi)
+print ("Menikah : ", menikah)
 ```
 
 
@@ -283,7 +293,7 @@ Misalkan, pada contoh berikut ini:
 a = 10
 b = 3
 c = a / b
-print(c)
+print(int(c))
 ```
 
 Hasilnya akan menjadi 3, kenapa?
@@ -301,15 +311,15 @@ Fungsi float() akan mengubah nilai a menjadi 10.0 dan b menjadi 3.0.
 
 Fungsi-fungsi untuk mengubah tipe data:
 
-int() untuk mengubah menjadi integer;
-long() untuk mengubah menjadi integer panjang;
-float() untuk mengubah menjadi float;
-bool() untuk mengubah menjadi boolean;
-chr() untuk mengubah menjadi karakter;
-str() untuk mengubah menjadi string.
-bin() untuk mengubah menjadi bilangan Biner.
-hex() untuk mengubah menjadi bilangan Heksadesimal.
-oct() untuk mengubah menjadi bilangan okta.
+* int() untuk mengubah menjadi integer;
+* long() untuk mengubah menjadi integer panjang;
+* float() untuk mengubah menjadi float;
+* bool() untuk mengubah menjadi boolean;
+* chr() untuk mengubah menjadi karakter;
+* str() untuk mengubah menjadi string.
+* bin() untuk mengubah menjadi bilangan Biner.
+* hex() untuk mengubah menjadi bilangan Heksadesimal.
+* oct() untuk mengubah menjadi bilangan okta.
 
 # Input dan Output
 
@@ -320,6 +330,7 @@ Input dalam python juga berbeda tergantung dari tipe data dan juga versi dari py
 ```bash
 angka1 = int(input("Masukkan angka pertama "))
 angka2 = int(input("Masukkan angka kedua "))
+print(angka1, angka2)
 ```
 
 jika kita memasukkan angka
@@ -342,6 +353,7 @@ nama = raw_input("Siapa nama kamu: ")
 Berbeda jika kita menggunakan python versi 3 maka kita sudah bisa melakukan input data hanya dengan perintah input saja.
 ```bash
 nama = input("Siapa namamu? ")
+print(nama)
 ```
 
 jika kita memasukkan nama
@@ -451,7 +463,7 @@ contoh dari pengaplikasian operator diatas adalah
 ```bash
 angka1 = int(input("Masukkan angka pertama "))
 angka1 += 5
-print (angka1)
+print("Setelah dijumlah 5, angka sekarang : ", angka1)
 ```
 
 jika kita melakukan input
@@ -461,7 +473,7 @@ jika kita melakukan input
 
 maka hasil outputnya adalah
 ```bash
-15
+Setelah dijumlah 5, angka sekarang : 15
 ```
 
 operator tersebut dapat diartikan sebagai
@@ -490,9 +502,9 @@ angka2 = int(input("Masukkan angka kedua "))
 hasil = angka1 > angka2
 print ("Apakah Angka pertama lebih besar dari Angka kedua? \n %r" % (hasil))
 hasil = angka1 < angka2
-print ("Apakah Angka pertama lebih besar dari Angka kedua? \n %r" % (hasil))
+print ("Apakah Angka pertama lebih kecil dari Angka kedua? \n %r" % (hasil))
 hasil = angka1 != angka2
-print ("Apakah Angka pertama lebih besar dari Angka kedua? \n %r" % (hasil))
+print ("Apakah Angka pertama tidak sama dengan Angka kedua? \n %r" % (hasil))
 ```
 
 Input
@@ -520,24 +532,21 @@ Negasi/Kebalikan	not
 
 Contoh dari penggunaan Operator Logika
 ```bash
-logika1 = True
-logika2 = False
-hasil = logika1 and logika2
-print("Apa hasil dari True AND False \n %r" % (hasil))
-hasil = logika1 or logika2
-print("Apa hasil dari True OR False \n %r" % (hasil))
-hasil = not logika2
-print("Apa hasil dari True NOT False \n %r" % (hasil))
+praktikum_bagus = True
+teori_bagus = True
+lulus_matkul_nilai_A = teori_bagus and praktikum_bagus
+lulus_matkul_nilai_B = teori_bagus or praktikum_bagus
+lulus_matkul_nilai_C = not teori_bagus
+print("apakah aku lulus dengan nilai A? ", lulus_matkul_nilai_A)
+print("apakah aku lulus dengan nilai B? ", lulus_matkul_nilai_B)
+print("apakah aku lulus dengan nilai C? ", lulus_matkul_nilai_C)
 ```
 
 Output
 ```bash
-Apa hasil dari True AND False?
- False
-Apa hasil dari True OR False?
- True
-Apa hasil dari NOT False?
- True
+apakah aku lulus dengan nilai A?  True
+apakah aku lulus dengan nilai B?  True
+apakah aku lulus dengan nilai C?  False
 ```
 
 ### Operator Bitwise
@@ -571,19 +580,25 @@ print("Hasil dari operasi Right Shift adalah %s" %  (hasil))
 
 jika kita melakukan input angka
 ```bash
-70
-52
+3
+5
 ```
 
 Output dari code diatas
 ```bash
-Hasil dari operasi AND adalah 4
-Hasil dari operasi OR adalah 118
-Hasil dari operasi XOR adalah 114
-Hasil dari operasi Negasi angka2 adalah -53
-Hasil dari operasi Left Shift adalah 315251973915934720
+Hasil dari operasi AND adalah 1
+Hasil dari operasi OR adalah 7
+Hasil dari operasi XOR adalah 6
+Hasil dari operasi Negasi angka2 adalah -6
+Hasil dari operasi Left Shift adalah 96
 Hasil dari operasi Right Shift adalah 0
 ```
+Ini bisa terjadi karena integer diubah ke biner seperti 
+3     : 0011
+5     : 0101
+AND   : 0001 => 1
+OR    : 0111 => 7
+dan seterusnya
 
 ### Operator Ternary
 Operator ini biasa digunakan seperti percabangan cara penggunaannya di bahasa pemrograman lain adalah dengan menggunakan tanda tanya ? dan titik dua :. Sedangkan python tidak memiliki operator tenary oleh karena itu kita bisa menggunakan IF/ELSE
