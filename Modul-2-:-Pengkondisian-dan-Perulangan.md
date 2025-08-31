@@ -229,10 +229,11 @@ if (condition1):
       # Executes when condition2 is true
    # if Block is end here
 # if Block is end here
+```
 
 ## Study Case #1
+```bash
 x = 41
-
 if x > 10:
   print("Above ten,")
   if x > 20:
@@ -265,8 +266,8 @@ for index in range(banyak_perulangan):
 ```
 
 ## Study Case #1
-ulang = 10
 ```bash
+ulang = 10
 for i in range(ulang):
     print(f"Perulangan ke-{i}")
 ```
