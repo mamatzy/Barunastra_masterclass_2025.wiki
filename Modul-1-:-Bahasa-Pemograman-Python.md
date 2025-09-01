@@ -182,9 +182,7 @@ Variabel adalah suatu tempat untuk menyimpan data, sedangkan tipe data adalah je
 
 Variabel bersifat mutable, artinya nilainya bisa berubah-ubah.
 
-![gambar](
-<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/9bc2fa3b-dd1f-46e2-a38a-44b4c89b7865" />
-)
+![gambar](https://github.com/user-attachments/assets/9bc2fa3b-dd1f-46e2-a38a-44b4c89b7865)
 ### Format Penulisan Variabel
 Format penulisan variabel adalah seperti ini
 
