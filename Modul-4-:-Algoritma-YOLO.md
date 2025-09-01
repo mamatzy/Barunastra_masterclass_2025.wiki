@@ -16,7 +16,7 @@ YOLO (You Only Look Once) object detection adalah algoritma pembelajaran mendala
 ![alt](https://lh5.googleusercontent.com/6qQuk3r8RMlw2_G98xRew1_09VvCLNmIyVSXcTwwe7YemALUbqshhQLLzd9TFnEnXpIMo0OXOI1cjlL4YVV9o9XvUXJ5M4apza9GjGP7LOjUbjXzls8z9VRMDE2jz1sRXkfF_Ezk=s0)
 
 
-##Konsep Dasar
+## Konsep Dasar
 YOLO memecah gambar input menjadi grid. Setiap sel pada grid bertanggung jawab untuk mendeteksi objek tertentu yang berada dalam sel tersebut. Untuk setiap sel, model akan melakukan prediksi:
 
 Koordinat bounding box (x, y, w, h) untuk objek.
@@ -24,7 +24,7 @@ Nilai keyakinan (confidence score) untuk prediksi objek tersebut.
 Kategori kelas objek (probabilitas kelas). YOLO dilatih secara end-to-end, artinya seluruh jaringan saraf dilatih bersamaan dari input gambar sampai menghasilkan bounding box dan klasifikasi objek. Hal ini mempermudah model untuk belajar pola deteksi objek secara efisien. YOLO menggunakan fungsi kerugian (loss function) yang menggabungkan kesalahan dari lokasi bounding box (lokalisasi) dan kesalahan dalam klasifikasi objek.
 ![alt](https://media.geeksforgeeks.org/wp-content/uploads/20200305122535/final_result.jpg)
 
-##Keunggulan
+## Keunggulan
 Kecepatan tinggi: Karena pendekatan satu tahap, YOLO jauh lebih cepat dibanding metode lain seperti Faster R-CNN.
 Akurasi real-time: Cocok untuk aplikasi yang memerlukan deteksi objek secara real-time seperti autonomous driving, surveillance systems, dan robotics.
 Generalisasi yang baik: YOLO dapat mengenali objek dari berbagai ukuran dan lokasi dalam gambar. 
