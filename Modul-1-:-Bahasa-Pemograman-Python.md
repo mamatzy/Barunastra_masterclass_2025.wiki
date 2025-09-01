@@ -182,7 +182,9 @@ Variabel adalah suatu tempat untuk menyimpan data, sedangkan tipe data adalah je
 
 Variabel bersifat mutable, artinya nilainya bisa berubah-ubah.
 
-
+![gambar](
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/9bc2fa3b-dd1f-46e2-a38a-44b4c89b7865" />
+)
 ### Format Penulisan Variabel
 Format penulisan variabel adalah seperti ini
 
@@ -237,7 +239,7 @@ contoh :
 ```bash
 jarak = 111.1111
 if type(jarak) == float :
-   	   print("jarak bertipe float")
+   	   # isi sesuatu agar hasil dapat keluar di terminal
 ```
 
 
@@ -330,7 +332,6 @@ Input dalam python juga berbeda tergantung dari tipe data dan juga versi dari py
 ```bash
 angka1 = int(input("Masukkan angka pertama "))
 angka2 = int(input("Masukkan angka kedua "))
-print(angka1, angka2)
 ```
 
 jika kita memasukkan angka
@@ -353,7 +354,6 @@ nama = raw_input("Siapa nama kamu: ")
 Berbeda jika kita menggunakan python versi 3 maka kita sudah bisa melakukan input data hanya dengan perintah input saja.
 ```bash
 nama = input("Siapa namamu? ")
-print(nama)
 ```
 
 jika kita memasukkan nama
@@ -517,9 +517,9 @@ Output
 ```bash
 Apakah Angka pertama lebih besar dari Angka kedua?
  True
-Apakah Angka pertama lebih besar dari Angka kedua?
+Apakah Angka pertama lebih kecil dari Angka kedua?
  False
-Apakah Angka pertama lebih besar dari Angka kedua?
+Apakah Angka pertama tidak sama dengan Angka kedua?
  True
 ```
 
@@ -594,11 +594,17 @@ Hasil dari operasi Left Shift adalah 96
 Hasil dari operasi Right Shift adalah 0
 ```
 Ini bisa terjadi karena integer diubah ke biner seperti 
+```bash
 3     : 0011
 5     : 0101
 AND   : 0001 => 1
+
+3     : 0011
+5     : 0101
 OR    : 0111 => 7
 dan seterusnya
+```
+
 
 ### Operator Ternary
 Operator ini biasa digunakan seperti percabangan cara penggunaannya di bahasa pemrograman lain adalah dengan menggunakan tanda tanya ? dan titik dua :. Sedangkan python tidak memiliki operator tenary oleh karena itu kita bisa menggunakan IF/ELSE
