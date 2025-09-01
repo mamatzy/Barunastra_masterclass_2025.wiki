@@ -65,19 +65,19 @@ Kemampuan Computer Vision
 ![alt](https://b2633864.smushcdn.com/2633864/wp-content/uploads/2020/06/opencv_selective_search_hierarchical.png?lossy=2&strip=1&webp=1)
 
 * Klasifikasi Gambar (Image Classification): Mengategorikan gambar berdasarkan kelas-kelas tertentu. Sebagai contoh, sistem bisa menentukan apakah sebuah gambar adalah gambar kucing atau anjing.
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdomino.ai%2Fblog%2Ffeature-extraction-and-image-classification-using-deep-neural-networks&psig=AOvVaw0Ofae_zWc8d2qzUfSK-q3U&ust=1756815155270000&source=images&cd=vfe&opi=89978449&ved=0CBcQjRxqFwoTCIDilOLmto8DFQAAAAAdAAAAABAE)
+![alt](https://cdn.sanity.io/images/kuana2sp/production-main/9b53e58d0fcae8dc7ff424d9d15b4d5c02a644e5-1418x539.jpg?w=1080&fit=max&auto=format)
 
 * Segmentasi Gambar (Image Segmentation): Memisahkan setiap piksel dalam gambar berdasarkan area atau objek yang berbeda. Ini bisa digunakan untuk menandai batas objek tertentu dalam gambar.
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmachinelearningknowledge.ai%2Fimage-segmentation-in-python-opencv%2F&psig=AOvVaw1UlUmoZRK4MNRCsU_njWuK&ust=1756815196435000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKD-6PDmto8DFQAAAAAdAAAAABAK)
+![alt](https://machinelearningknowledge.ai/wp-content/uploads/2021/03/semantic-segmentation.png)
 
 * Pengenalan Wajah (Facial Recognition): Sistem mengenali wajah individu dalam gambar atau video, sering digunakan dalam aplikasi keamanan dan autentikasi.
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpyimagesearch.com%2F2018%2F09%2F24%2Fopencv-face-recognition%2F&psig=AOvVaw2fP6NGexPywqojIS6T88qK&ust=1756815224578000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCIDG8P7mto8DFQAAAAAdAAAAABAE)
+![alt](https://machinelearningmastery.com/wp-content/uploads/2019/03/Pipeline-for-the-Multi-Task-Cascaded-Convolutional-Neural-Network-862x1024.png)
 
 * Pelacakan Objek (Object Tracking): Mengikuti pergerakan objek di dalam video. Ini penting dalam aplikasi seperti sistem pengawasan atau pemantauan lalu lintas.
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbroutonlab.com%2Fblog%2Fopencv-object-tracking%2F&psig=AOvVaw0IG37GJCvnSsKSrIuu617D&ust=1756815273340000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPi-wZjnto8DFQAAAAAdAAAAABAK)
+![alt](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*QOJ4KNBl_6bT6iAA9ByOiQ.png)
 
 * Pengenalan Teks (Optical Character Recognition - OCR): Mengubah teks dalam gambar atau dokumen menjadi format yang bisa dibaca oleh komputer, seperti mengenali tulisan tangan atau teks cetak dalam gambar.
-![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fencord.com%2Fblog%2Frealtime-text-recognition-with-tesseract-using-opencv%2F&psig=AOvVaw3XGIqkwxGtvEEO3H531xaB&ust=1756815315099000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMimxannto8DFQAAAAAdAAAAABAE)
+![alt](https://images.prismic.io/encord/a36ddfc8-a827-4724-a45d-d519ef96a241_Real+Time+Text+Detection+from+Webcam+Video+Stream+-+Encord.png?auto=compress,format)
 
 
 ## Apa itu OpenCV?
