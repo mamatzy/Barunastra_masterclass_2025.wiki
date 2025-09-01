@@ -24,31 +24,31 @@
 
 
 # Library/Pustaka
->*Library adalah kumpulan kode siap pakai yang memudahkan pemrograman.
+>Library adalah kumpulan kode siap pakai yang memudahkan pemrograman.
 Di dunia pemrograman, library juga merupakan tempat penyimpanan, tapi bukan untuk buku, melainkan kumpulan kode yang sebelumnya sudah dikompilasi. Kumpulan kode ini nantinya bisa digunakan dalam sebuah program. Selain kode yang telah dikompilasi sebelumnya, library mungkin juga berisi dokumentasi, data konfigurasi, templat pesan, kelas, nilai, dan sebagainya.
 
 ## TensorFlow
->*Platform open-source dari Google untuk machine learning dan deep learning.
+>Platform open-source dari Google untuk machine learning dan deep learning.
 TensorFlow adalah platform end-to-end open-source untuk membuat aplikasi machine learning atau komputasi numerik cepat yang dibuat dan dirilis oleh Google. Library dasar ini dapat dipakai untuk membuat model deep learning secara langsung atau menggunakan library wrapper untuk menyederhanakan proses yang dibangun di atas TensorFlow.
 
 ## NumPy
->*Library untuk komputasi numerik, terutama operasi array, aljabar linier, dan transformasi Fourier.
+>Library untuk komputasi numerik, terutama operasi array, aljabar linier, dan transformasi Fourier.
 NumPy (Numerical Python) adalah library python yang digunakan untuk bekerja dengan array dan juga memiliki fungsi yang bekerja dalam domain aljabar linier, transformasi fourier, dan matriks.
 
 ## Pandas
->*Menyediakan struktur data (DataFrame) untuk analisis, manipulasi, dan pembersihan data.
+>Menyediakan struktur data (DataFrame) untuk analisis, manipulasi, dan pembersihan data.
 Pandas adalah perpustakaan penting bagi para data scientist. Library untuk machine learning yang bersifat open source ini menyediakan struktur data tingkat tinggi yang fleksibel serta berbagai alat analisis. Penggunaannya memudahkan analisis data, manipulasi data, dan pembersihan data.
 
 ## Matplotlib
->*Digunakan untuk visualisasi data, membuat grafik, histogram, pie chart, scatter plot, dll.
+>Digunakan untuk visualisasi data, membuat grafik, histogram, pie chart, scatter plot, dll.
 Jenis library ini bertanggung jawab untuk merencanakan data numerik. Itulah alasan Matplotlib digunakan dalam analisis data. Library python yang bersifat open source ini dapat memplot angka-angka berdefinisi tinggi seperti diagram lingkaran, histogram, scatterplot, grafik, dan lain-lain.
 
 ## Pytorch
->*Library deep learning dari Facebook, fleksibel dengan dynamic computation graph, mendukung GPU.
+>Library deep learning dari Facebook, fleksibel dengan dynamic computation graph, mendukung GPU.
 PyTorch adalah library open-source untuk machine learning dan deep learning yang dikembangkan oleh Facebook AI Research. PyTorch populer karena mendukung dynamic computation graph sehingga lebih fleksibel dalam pengembangan model. Dengan PyTorch, kita bisa membangun, melatih, dan menguji model neural network dengan sintaks Python yang sederhana. PyTorch juga memiliki integrasi kuat dengan GPU untuk mempercepat komputasi.
 
 ## OpenCV
->*Library open-source untuk computer vision, pengolahan gambar, dan video.
+>Library open-source untuk computer vision, pengolahan gambar, dan video.
 OpenCV-Python adalah pustaka pemrograman sumber terbuka untuk visi komputer dan pemrosesan gambar. Pustaka ini menyediakan berbagai fungsi untuk operasi gambar dan video, memungkinkan pengembang untuk memproses, menganalisis, dan memanipulasi data visual dalam berbagai aplikasi.
 
 
@@ -96,7 +96,7 @@ Salah satu tugas dasar dalam Computer Vision adalah membaca dan menampilkan gamb
 import cv2
 
 # Membaca gambar dari file
-img = cv2.imread('path_to_image.jpg')
+img = cv2.imread('images/images.jpg')
 
 # Menampilkan gambar
 cv2.imshow('Gambar', img)
@@ -112,11 +112,18 @@ cv2.destroyAllWindows()
 Konversi gambar ke grayscale sering digunakan dalam OpenCV karena beberapa alasan utama. Menyederhanakan Komputasi Gambar berwarna biasanya terdiri dari tiga saluran (Red, Green, Blue - RGB), sehingga setiap piksel memiliki tiga nilai intensitas warna. Konversi ke grayscale mengubah gambar menjadi satu saluran saja, dengan satu nilai intensitas per piksel. Ini mengurangi kompleksitas data dan mempercepat komputasi dalam banyak algoritma.
 
 ```bash
-# Konversi gambar menjadi grayscale
+import cv2
+
+# Membaca gambar dari file
+img = cv2.imread('images/images.jpg')
+
+# Mengubah gambar menjadi abu abu
 gray_img = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
-# Menampilkan gambar grayscale
-cv2.imshow('Gambar Grayscale', gray_img)
+# Menampilkan gambar
+cv2.imshow('Gambar', gray_img)
+
+# Menunggu tombol apapun untuk menutup jendela
 cv2.waitKey(0)
 cv2.destroyAllWindows()
 ```
@@ -125,8 +132,14 @@ cv2.destroyAllWindows()
 Canny edge detection adalah sebuah algoritma multi-tahap dalam pengolahan citra yang dikembangkan oleh John F. Canny pada tahun 1986 untuk mengidentifikasi dan mengekstraksi tepi (garis batas) suatu objek dalam gambar secara akurat dan efisien. Metode ini bekerja dengan mengurangi noise, menipiskan tepi menjadi satu piksel, dan mempertahankan piksel tepi yang kuat melalui ambang histeresis, menjadikannya salah satu standar dalam visi komputer untuk tugas-tugas seperti deteksi objek dan analisis citra. 
 
 ```bash
+import cv2
+
+# Membaca gambar dari file
+img = cv2.imread('images/images.jpg')
+gray_img = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
 # Melakukan deteksi tepi dengan algoritma Canny
-edges = cv2.Canny(gray_img, 100, 200)
+edges = cv2.Canny(gray_img, 100, 200) #100 adalah treshold bawah, dan 200 adalah treshold atas
 
 # Menampilkan hasil deteksi tepi
 cv2.imshow('Deteksi Tepi', edges)
@@ -139,14 +152,25 @@ cv2.destroyAllWindows()
 Anda dapat menyimpan hasil gambar setelah proses pengolahan dengan menggunakan cv2.imwrite().
 
 ```bash
+import cv2
+
+# Membaca gambar dari file
+img = cv2.imread('images/images.jpg')
+gray_img = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
 # Menyimpan gambar grayscale ke file baru
 cv2.imwrite('gray_image.jpg', gray_img)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
 ```
 
 
 ## Mengakses Kamera/Webcam
 OpenCV memungkinkan kita untuk menggunakan kamera perangkat untuk melakukan streaming video secara real-time.
 ```bash
+import cv2
+
 # Mengakses kamera (0 adalah default kamera pertama)
 cap = cv2.VideoCapture(0)
 
@@ -181,7 +205,7 @@ while True:
 
     # Menambahkan teks pada video
     font = cv2.FONT_HERSHEY_SIMPLEX
-    cv2.putText(frame, 'Hello OpenCV', (10, 30), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+    cv2.putText(frame, 'Hello Dunia', (10, 30), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 
     cv2.imshow('Video Streaming', frame)
     
@@ -191,8 +215,8 @@ while True:
 cap.release()
 cv2.destroyAllWindows()
 ```
-Parameter cv2.putText():
 
+Parameter cv2.putText():
 
 * frame: Gambar atau frame di mana teks akan ditambahkan.
 * 'Hello OpenCV': Teks yang ingin ditampilkan.
