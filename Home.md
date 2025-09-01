@@ -13,12 +13,8 @@
 
 ## Modul 3 : Library Opencv
 - Library di python
-- Pengenalan OpenCV
-- Membaca & Menampilkan Gambar
-- Mengubah Warna Gambar
-- Canny Edge Detection
-- Mengakses Kamera
-- Menambah Teks dan Bentuk
+- Computer Vision dengan OpenCV
+- Memanipulasi Gambar dengan OpenCV 
 
 ## Modul 4 : Algoritma YOLO
 - Pengenalan yolo
