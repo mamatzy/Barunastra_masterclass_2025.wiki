@@ -19,14 +19,14 @@
 Percabangan memungkinkan kita untuk menentukan kode manakah yang akan kita eksekusi berdasarkan suatu kondisi. Percabangan di bahasa python ada 3, yaitu if, else/if, if-elif-else.
 
 
-### Percabangan if
+## Percabangan if
 Percabangan if digunakan saat terdapat satu pilihan keputusan.
 Cara kerja percabangan if yaitu memeriksa dan mengevaluasi suatu kondisi untuk menentukan apakah instruksi selanjutnya dalam bracket akan dijalankan atau tidak oleh program.
 Jika kondisi tersebut bernilai TRUE (1), kode yang di dalam bracket akan dieksekusi.
 Sebaliknya jika kondisi tersebut bernilai FALSE (0), kode yang di dalam bracket tidak akan dieksekusi.
 
 
-### Cara Penulisan
+## Cara Penulisan
 Penulisan blok if, harus diberikan indentasi tab atau spasi 2x.
 
 syntax:
@@ -48,7 +48,7 @@ if lulus == "tidak":
 ```
 
 
-## Study Case #1
+### Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
 
 Code
@@ -82,7 +82,7 @@ Apakah kamu lulus? [ya/tidak]:
 
 
 
-## Study Case #2
+### Study Case #2
 
 ```bash
 total_belanja = input("Total belanja: Rp ")
@@ -104,7 +104,7 @@ print("Datang lagi yaa...")
 
 
 
-### Percabangan If-Else
+## Percabangan If-Else
 Percabangan if-else digunakan saat terdapat dua pilihan keputusan.
 
 Syntax
@@ -121,11 +121,11 @@ True - body if dieksekusi, dan body else dilewati.
 False - body else dieksekusi, dan body if dilewati
 
 
-## Study Case #1
+### Study Case #1
 Kalau kita tidak lulus dalam ujian, maka kita ikut remidi. Sedangkan, kalau lulus akan naik kelas.
 Flowchart
 
-### Flowchart
+## Flowchart
 ![image](https://github.com/user-attachments/assets/1a567e98-a5cc-4ce9-ada8-bf05d5e4c7da)
 
 Code
@@ -159,7 +159,7 @@ Output #2
 Apakah kamu lulus? [ya/tidak]: yipiyey kamu naik kelas :D
 ```
 
-### Percabangan If-Elif-Else
+## Percabangan If-Elif-Else
 Percabangan if-elif-else digunakan saat terdapat lebih dari dua pilihan keputusan.
 Syntax
 ```bash
@@ -176,7 +176,7 @@ if condition1 - Jika condition1 bernilai true, maka program akan mengeksekusi bl
 elif condition2 - Jika condition1 bernilai false, maka program akan memeriksa condition2. Jika condition2 bernilai true, maka program akan mengeksekusi blok kode 2.
 else - Jika condition1 dan condition2 bernilai false, program secara default akan mengeksekusi blok kode 3.
 
-## Study Case #1
+### Study Case #1
 ```bash
 lulus = input("Apakah kamu lulus? [ya/tidak]: ")
 if lulus == "tidak":
@@ -217,7 +217,7 @@ Output #3
 Apakah kamu lulus? [ya/tidak]: ngetik yang bener cu
 ```
 
-### Percabangan Bersarang
+## Percabangan Bersarang
 flowchart
 ![image](https://github.com/user-attachments/assets/24d42f78-feb1-44fb-a71b-ea3176408091)
 
@@ -231,7 +231,7 @@ if (condition1):
 # if Block is end here
 ```
 
-## Study Case #1
+### Study Case #1
 ```bash
 x = 41
 if x > 10:
@@ -255,7 +255,7 @@ Perulangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuat
 
 Perulangan for disebut counted loop (perulangan yang terhitung), sementara perulangan while disebut uncounted loop (perulangan yang tak terhitung). Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara while untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
 
-### Perulangan For
+## Perulangan For
 
 Syntax
 ```bash
@@ -265,7 +265,7 @@ for index in range(banyak_perulangan):
 #kode ini tidak akan diulang karena berada di luar for
 ```
 
-## Study Case #1
+### Study Case #1
 ```bash
 ulang = 10
 for i in range(ulang):
@@ -287,8 +287,8 @@ Perulangan ke-9
 ```
 
 
-## Study Case #2
-With break statement
+##E Study Case #2
+Break statement adalah statement dimana akan memberhentikan loop atau perulangan ketika ada kondisi tertentu
 ```bash
 fruits = ["apple", "banana", "cherry"]
 for x in fruits:
@@ -304,8 +304,8 @@ apple
 banana
 ```
 
-## Study Case #3
-With continue statement
+### Study Case #3
+Continue statement adalah statement dimana akan melewati atau meloncati suatu kondisi tertentu, lalu melanjutkan kembali loop atau perulangan
 
 ```bash
 fruits = ["apple", "banana", "cherry"]
@@ -321,7 +321,7 @@ apple
 cherry
 ```
 
-### Perulangan While
+## Perulangan While
 Dengan perulangan while kita dapat mengeksekusi sekumpulan pernyataan selama kondisinya True (benar).
 
 Syntax
@@ -332,7 +332,7 @@ while <condition>:
 ```
 
 
-## Study Case #1
+### Study Case #1
 ```bash
 i = 1
 while i < 6:
@@ -350,7 +350,7 @@ Output
 5
 ```
 
-## Study Case #2
+### Study Case #2
 
 With break statement With the break statement we can stop the loop even if the while condition is true:
 ```bash
@@ -369,7 +369,7 @@ Output
 3
 ```
 
-## Study Case #3
+### Study Case #3
 With continue statement With the continue statement we can stop the current iteration, and continue with the next
 ```bash
 i = 0
