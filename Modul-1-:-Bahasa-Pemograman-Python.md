@@ -1,34 +1,34 @@
 ## Daftar Isi
 
-- Pengenalan Bahasa Python
-> * Apa itu python?
-> * Apa yang dapat dilakukan python?
-> * Apa yang membedakan python dengan bahasa pemograman lain?
+- [Pengenalan Bahasa Python](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#pengenalan-bahasa-pemograman-python)
+> * [text](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-itu-pyhon)Apa itu python?
+> * [Apa yang dapat dilakukan python?](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-yang-dapat-dilakukan-python)
+> * [Apa yang membedakan python dengan bahasa pemograman lain?](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-yang-membedakan-python-dengan-bahasa-pemrograman-lain)
 
-- Aturan Penulisan Python
-> * Penulisan Statement
-> * Penulisan String
-> * Penulisan Case
-> * Penulisan Blok Program
-> * Penulisan Komentar
+- [Aturan Penulisan Python](url)
+> * [Penulisan Statement](url)
+> * [Penulisan String](url)
+> * [Penulisan Case](url)
+> * [Penulisan Blok Program](url)
+> * [Penulisan Komentar](url)
 
-- Variabel dan Tipe Data
-> * Format Penulisan Variabel
-> * Aturan Penulisan Variabel
-> * Menghapus Variabel
-> * Tipe data
-> * Jenis-Jenis Tipe Data
-> * Konversi Tipe Data
+- [Variabel dan Tipe Data](url)
+> * [Format Penulisan Variabel](url)
+> * [Aturan Penulisan Variabel](url)
+> * [Menghapus Variabel](url)
+> * [Tipe data](url)
+> * [Jenis-Jenis Tipe Data](url)
+> * [Konversi Tipe Data](url)
 
-- Input dan Output
-> * Penulisan Input
-> * Penulisan Output
+- [Input dan Output](url)
+> * [Penulisan Input](url)
+> * [Penulisan Output](url)
 
-- Operator
-> * Operator Aritmatika
-> * Operator Penugasan
-> * Operator Logika
-> * Operator Bitwise
+- [Operator](url)
+> * [Operator Aritmatika](url)
+> * [Operator Penugasan](url)
+> * [Operator Logika](url)
+> * [Operator Bitwise](url)
 
 
 
