@@ -11,11 +11,11 @@
 - Percabangan
 - Perulangan
 
-## Modul 3 : Library Opencv
+## [Modul 3 : Library Opencv](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-3-:-Library-OpenCV)
 - Library di python
 - Computer Vision dengan OpenCV
 - Memanipulasi Gambar dengan OpenCV 
 
-## Modul 4 : Algoritma YOLO
+## [Modul 4 : Algoritma YOLO](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-4-:-Algoritma-YOLO)
 - Pengenalan yolo
 - Kombinasi yolo dengan opencv & python
