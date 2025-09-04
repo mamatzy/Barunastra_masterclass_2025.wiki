@@ -1,16 +1,16 @@
 ## Daftar Isi
 
 - [Pengenalan Bahasa Python](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#pengenalan-bahasa-pemograman-python)
-> * [text](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-itu-pyhon)Apa itu python?
+> * [Apa itu python?](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-itu-pyhon)
 > * [Apa yang dapat dilakukan python?](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-yang-dapat-dilakukan-python)
 > * [Apa yang membedakan python dengan bahasa pemograman lain?](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#apa-yang-membedakan-python-dengan-bahasa-pemrograman-lain)
 
-- [Aturan Penulisan Python](url)
-> * [Penulisan Statement](url)
-> * [Penulisan String](url)
-> * [Penulisan Case](url)
-> * [Penulisan Blok Program](url)
-> * [Penulisan Komentar](url)
+- [Aturan Penulisan Python](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#aturan-penulisan-python)
+> * [Penulisan Statement](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#penulisan-statement)
+> * [Penulisan String](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#penulisan-string)
+> * [Penulisan Case](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#penulisan-case)
+> * [Penulisan Blok Program](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#penulisan-blok-program)
+> * [Penulisan Komentar](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#cara-penulisan-komentar)
 
 - [Variabel dan Tipe Data](url)
 > * [Format Penulisan Variabel](url)
