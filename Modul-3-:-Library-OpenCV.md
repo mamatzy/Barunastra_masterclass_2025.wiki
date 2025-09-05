@@ -24,31 +24,31 @@
 
 
 # Library/Pustaka
->Library adalah kumpulan kode siap pakai yang memudahkan pemrograman.
+Library adalah kumpulan kode siap pakai yang memudahkan pemrograman.
 Di dunia pemrograman, library juga merupakan tempat penyimpanan, tapi bukan untuk buku, melainkan kumpulan kode yang sebelumnya sudah dikompilasi. Kumpulan kode ini nantinya bisa digunakan dalam sebuah program. Selain kode yang telah dikompilasi sebelumnya, library mungkin juga berisi dokumentasi, data konfigurasi, templat pesan, kelas, nilai, dan sebagainya.
 
 ## TensorFlow
->Platform open-source dari Google untuk machine learning dan deep learning.
+Platform open-source dari Google untuk machine learning dan deep learning.
 TensorFlow adalah platform end-to-end open-source untuk membuat aplikasi machine learning atau komputasi numerik cepat yang dibuat dan dirilis oleh Google. Library dasar ini dapat dipakai untuk membuat model deep learning secara langsung atau menggunakan library wrapper untuk menyederhanakan proses yang dibangun di atas TensorFlow.
 
 ## NumPy
->Library untuk komputasi numerik, terutama operasi array, aljabar linier, dan transformasi Fourier.
+Library untuk komputasi numerik, terutama operasi array, aljabar linier, dan transformasi Fourier.
 NumPy (Numerical Python) adalah library python yang digunakan untuk bekerja dengan array dan juga memiliki fungsi yang bekerja dalam domain aljabar linier, transformasi fourier, dan matriks.
 
 ## Pandas
->Menyediakan struktur data (DataFrame) untuk analisis, manipulasi, dan pembersihan data.
+Menyediakan struktur data (DataFrame) untuk analisis, manipulasi, dan pembersihan data.
 Pandas adalah perpustakaan penting bagi para data scientist. Library untuk machine learning yang bersifat open source ini menyediakan struktur data tingkat tinggi yang fleksibel serta berbagai alat analisis. Penggunaannya memudahkan analisis data, manipulasi data, dan pembersihan data.
 
 ## Matplotlib
->Digunakan untuk visualisasi data, membuat grafik, histogram, pie chart, scatter plot, dll.
+Digunakan untuk visualisasi data, membuat grafik, histogram, pie chart, scatter plot, dll.
 Jenis library ini bertanggung jawab untuk merencanakan data numerik. Itulah alasan Matplotlib digunakan dalam analisis data. Library python yang bersifat open source ini dapat memplot angka-angka berdefinisi tinggi seperti diagram lingkaran, histogram, scatterplot, grafik, dan lain-lain.
 
 ## Pytorch
->Library deep learning dari Facebook, fleksibel dengan dynamic computation graph, mendukung GPU.
+Library deep learning dari Facebook, fleksibel dengan dynamic computation graph, mendukung GPU.
 PyTorch adalah library open-source untuk machine learning dan deep learning yang dikembangkan oleh Facebook AI Research. PyTorch populer karena mendukung dynamic computation graph sehingga lebih fleksibel dalam pengembangan model. Dengan PyTorch, kita bisa membangun, melatih, dan menguji model neural network dengan sintaks Python yang sederhana. PyTorch juga memiliki integrasi kuat dengan GPU untuk mempercepat komputasi.
 
 ## OpenCV
->Library open-source untuk computer vision, pengolahan gambar, dan video.
+Library open-source untuk computer vision, pengolahan gambar, dan video.
 OpenCV-Python adalah pustaka pemrograman sumber terbuka untuk visi komputer dan pemrosesan gambar. Pustaka ini menyediakan berbagai fungsi untuk operasi gambar dan video, memungkinkan pengembang untuk memproses, menganalisis, dan memanipulasi data visual dalam berbagai aplikasi.
 
 
