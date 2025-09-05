@@ -1,16 +1,16 @@
 ## Daftar Isi
 
-- Percabangan
-> * Percabangan If 
-> * Cara Penulisan
-> * Flowchart
-> * Percabangan If-Else
-> * Percabangan If-Elif-Else
-> * Percabangan Bersarang
+- [Percabangan](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan)
+> * [Percabangan If](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan)
+> * [Cara Penulisan](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan-if)
+> * [Flowchart](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#cara-penulisan)
+> * [Percabangan If-Else](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan-if-else)
+> * [Percabangan If-Elif-Else](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan-if-elif-else)
+> * [Percabangan Bersarang](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#percabangan-bersarang)
 
-- Perulangan
-> * Perulangan For
-> * Perulangan While
+- [Perulangan](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#perulangan)
+> * [Perulangan For](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#perulangan-for)
+> * [Perulangan While](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan#perulangan-while)
 
 
 
@@ -287,8 +287,8 @@ Perulangan ke-9
 ```
 
 
-##E Study Case #2
-Break statement adalah statement dimana akan memberhentikan loop atau perulangan ketika ada kondisi tertentu
+## Study Case #2
+Pernyataan break dalam Python adalah sebuah instruksi kontrol perulangan yang digunakan untuk menghentikan perulangan (baik for maupun while) seketika saat kondisi tertentu terpenuhi. Ketika break dieksekusi, kontrol program langsung keluar dari loop dan dilanjutkan ke pernyataan berikutnya setelah blok loop tersebut. Berikut contohnya:
 ```bash
 fruits = ["apple", "banana", "cherry"]
 for x in fruits:
@@ -305,7 +305,7 @@ banana
 ```
 
 ### Study Case #3
-Continue statement adalah statement dimana akan melewati atau meloncati suatu kondisi tertentu, lalu melanjutkan kembali loop atau perulangan
+Continue statement dalam Python adalah sebuah pernyataan kontrol perulangan yang menginterupsi iterasi saat ini dan langsung melanjutkan ke iterasi berikutnya dari sebuah loop for atau while. Ini berarti kode di bawah pernyataan continue dalam iterasi tersebut akan dilewati, dan eksekusi akan kembali ke awal loop untuk memulai iterasi selanjutnya.
 
 ```bash
 fruits = ["apple", "banana", "cherry"]
@@ -351,8 +351,7 @@ Output
 ```
 
 ### Study Case #2
-
-With break statement With the break statement we can stop the loop even if the while condition is true:
+Pernyataan break dalam Python adalah sebuah instruksi kontrol perulangan yang digunakan untuk menghentikan perulangan (baik for maupun while) seketika saat kondisi tertentu terpenuhi. Ketika break dieksekusi, kontrol program langsung keluar dari loop dan dilanjutkan ke pernyataan berikutnya setelah blok loop tersebut. Berikut contohnya:
 ```bash
 i = 1
 while i < 6:
@@ -370,7 +369,7 @@ Output
 ```
 
 ### Study Case #3
-With continue statement With the continue statement we can stop the current iteration, and continue with the next
+Continue statement dalam Python adalah sebuah pernyataan kontrol perulangan yang menginterupsi iterasi saat ini dan langsung melanjutkan ke iterasi berikutnya dari sebuah loop for atau while. Ini berarti kode di bawah pernyataan continue dalam iterasi tersebut akan dilewati, dan eksekusi akan kembali ke awal loop untuk memulai iterasi selanjutnya.
 ```bash
 i = 0
 while i < 6:
