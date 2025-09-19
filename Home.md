@@ -6,13 +6,14 @@
 - Variabel dan Tipe Data
 - Input dan Output
 - Operator
+- Fungsi
 
 ## [Modul 2 : Pengkondisian dan Perulangan](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-2-:-Pengkondisian-dan-Perulangan)
 - Percabangan
 - Perulangan
 
 ## [Modul 3 : Library Opencv](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-3-:-Library-OpenCV)
-- Library di python
+- Library di Python
 - Computer Vision dengan OpenCV
 - Memanipulasi Gambar dengan OpenCV 
 
