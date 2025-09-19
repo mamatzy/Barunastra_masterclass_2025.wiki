@@ -37,7 +37,7 @@
 > * [Parameter Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#parameter-fungsi)
 > * [Pemanggilan Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#pemanggilan-fungsi)
 > * [Nilai Return Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#nilai-return-fungsi)
-> * [If __name__ == __main__](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#if-name--main)
+> * [If \_\_name\_\_ == '\_\_main\_\_'](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#if-name--main)
 
 
 # Pengenalan Bahasa Pemograman Python
@@ -681,7 +681,7 @@ def salam():
 salam()
 ```
 
-### If __name__ == __main__
+### If \_\_name\_\_ == '\_\_main\_\_'
 Perintah diatas menandakan bahwa kode dapat di import ataupun dijalankan secara individu. Fungsi dan kelas di dalam file python dapat digunakan kembali tanpa melakukan eksekusi pada blok fungsi main(). Contoh penerapan penggunaannya adalah library.
 
 Contoh Penggunaan
