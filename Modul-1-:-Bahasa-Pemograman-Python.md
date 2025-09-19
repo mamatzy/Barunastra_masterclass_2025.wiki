@@ -32,6 +32,12 @@
 > * [Operator Bitwise](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#operator-bitwise)
 > * [Operator Ternary](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#operator-ternary)
 
+- [Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#fungsi)
+> * [Pendefinisian Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#pendefinisian-fungsi)
+> * [Parameter Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#parameter-fungsi)
+> * [Pemanggilan Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#pemanggilan-fungsi)
+> * [Nilai Return Fungsi](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#nilai-return-fungsi)
+> * [If __name__ == __main__](https://github.com/mamatzy/Barunastra_masterclass_2025/wiki/Modul-1-:-Bahasa-Pemograman-Python#if-name-main)
 
 
 # Pengenalan Bahasa Pemograman Python
@@ -608,3 +614,100 @@ dan seterusnya
 
 ### Operator Ternary
 Operator ini biasa digunakan seperti percabangan cara penggunaannya di bahasa pemrograman lain adalah dengan menggunakan tanda tanya ? dan titik dua :. Sedangkan python tidak memiliki operator tenary oleh karena itu kita bisa menggunakan IF/ELSE
+
+# Fungsi
+Fungsi adalah sebuah kumpulan statement untuk melakukan tugas spesifik, yang bisa membutuhkan input ataupun tidak, untuk menghasilkan output yang sesuai.
+
+Tujuan fungsi secara umum adalah untuk membuat program menjadi lebih modular. Fungsi digunakan ketika ingin menjalankan serangkaian perintah secara berulang kali, terkadang dengan input yang berbeda, dengan tujuan tidak mengulang penulisan kode berkali-kali, serta apabila nantinya program mengalami bug akan mempermudah proses perbaikan.
+
+### Pendefinisian Fungsi
+Sebelum fungsi dapat digunakan dan bisa dipanggil, perlu dilakukan pendefinisan terlebih dahulu. Pendefinisian ditujukan untuk mendefinisikan apa yang fungsi tersebut lakukan ketika fungsi tersebut dipanggil.
+
+Berikut adalah sintaks melakukan pendefinisian fungsi:
+```bash
+def <nama_fungsi>(<parameter1>, <parameter2>, ...):
+    statement1
+    statement2
+    statement3
+```
+
+Contoh
+```bash
+def perhitungan(angka1, angka2):
+    hasil = angka1 + angka2
+    print(hasil)
+```
+
+### Parameter Fungsi
+Parameter pada fungsi bersifat layaknya input yang diberikan kepada sebuah fungsi. Jumlah parameter dapat dibuat sesuai kebutuhan. Penulisan parameter lebih dari satu dipisahkan dengan tanda `,`.
+
+Contoh
+```bash
+def salam(nama, umur):
+    print("Nama saya " + nama + ", umur " + umur)
+```
+
+### Pemanggilan Fungsi
+Untuk memanggil fungsi, dilakukan dengan menulis nama fungsinya diikuti dengan tanda `()`. Apabila fungsi memiliki parameter, maka didalam tanda () dituliskan nilai/variabel/objek untuk dijadikan argumen dan dipisahkan dengan `,` untuk parameter lebih dari satu. Argumen yang dimasukkan harus sesuai dengan tipe data parameter fungsinya.
+
+```bash
+cetak()
+jumlah(2,5)
+hapus("Budi")
+favorit(x)
+```
+
+### Nilai Return Fungsi
+Jika kita menginginkan fungsi yang kita jalankan menghasilkan sebuah nilai, kita dapat menambahkan keyword `return`. Saat menemukan statement `return` pada fungsi, maka fungsi akan berhenti dari titik dimana `return` dipanggil, lalu kembali ke kode yang memanggil fungsi tersebut.
+
+Berikut merupakan contoh penggunaan return
+```bash
+def jumlah(a,b):
+    c = a + b
+    return c
+
+a = 1
+b = 2
+c = jumlah(a, b)
+
+print(c)
+```
+
+Sebuah fungsi juga dapat tidak mengembalikan nilai (berupa void) dengan cara tidak perlu menambakan keyword `return`
+```bash
+def salam():
+    print("Halo")
+
+salam()
+```
+
+### If __name__ == __main__
+Perintah diatas menandakan bahwa kode dapat di import ataupun dijalankan secara individu. Fungsi dan kelas di dalam file python dapat digunakan kembali tanpa melakukan eksekusi pada blok fungsi main(). Contoh penerapan penggunaannya adalah library.
+
+Contoh Penggunaan
+```bash
+# test.py
+def hitung(a, b):
+    return a + b
+
+def main():
+    a = 1
+    b = 2
+    print(hitung(a, b))
+
+if __name__ == "__main__":
+    main()
+```
+
+```bash
+# test2.py
+from test import hitung
+
+def main():
+    a = 3
+    b = 4
+    print(hitung(a, b))
+
+if __name__ == "__main__":
+    main()
+```
